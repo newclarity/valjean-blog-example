@@ -5,14 +5,14 @@ A sample blog converted from WordPress to [Hugo](https://gohugo.io/) by [Valjean
 To repeat the conversion, install Valjean and Hugo, then run these from this folder:
 
 ```bash
-valjean convert --force newclarity.us.yaml
+valjean convert --force blog.newclarity.us.yaml
 ```
 
 ```bash
 hugo
 ```
 
-`wordpress/blog.sql` is the old WordPress database, with 300 posts, 10 pages and 721 comments. Its two user accounts are made up and have no passwords. The WordPress site's address was `newclarity.us`, so the file with the choices for the conversion is `newclarity.us.yaml`.
+`wordpress/blog.sql` is the old WordPress database, with 300 posts, 10 pages and 721 comments. Its two user accounts are made up and have no passwords. The WordPress site's address was `blog.newclarity.us`, so the file with the choices for the conversion is `blog.newclarity.us.yaml`.
 
 ## Where the content came from
 
